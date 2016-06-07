@@ -32,6 +32,9 @@ Day 3
   - .ui -> uic -> import with code completion
   - Where plugins are located
   - Running the tests.
+  - IFace <-> Plugin
+  - Plugin interface: InitGui (registers run and other) Unload
+  - PyQT4
 - 10:00 Allow users to try Lutra's tut.
 - 11:00 Extend it to talk to api.
 - 13:00 Open discussions with focus o group questions.
