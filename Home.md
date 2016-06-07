@@ -12,22 +12,26 @@ Day 1
 
 Day 2
 
-- 13:00 Django auth user 
--       Profile
--       Extending base
-- 14:00 Middleware
-
--  9:00 Multi language 
--       easymode
--       rosettastone
-- 10:00 Celery
--       beat
--       delay
-- 11:00
+- 9:00 Django auth user 
+ - Profile
+ - Extending base
+- 10:00 Middleware
+- 10:30 Testing
+- 11:00 Multi language 
+ - easymode
+ - rosettastone
+- 13:00 Celery
+ - beat
+ - delay
+- 14:00 Elastic Search
+- 15:00 Advanced topic X
 
 Day 3
 -  9:00 Build simple qgis app demo as an example.
--       Plugin builder
--       Where plugins are located
+  - Plugin builder.
+  - .ui -> uic -> import with code completion
+  - Where plugins are located
+  - Running the tests.
 - 10:00 Allow users to try Lutra's tut.
 - 11:00 Extend it to talk to api.
+- 13:00 Open discussions with focus o group questions.
