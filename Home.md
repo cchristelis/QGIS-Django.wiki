@@ -40,6 +40,7 @@ Day 3
   - [inasafe coding conventions](https://github.com/inasafe/inasafe/wiki/Coding-Standards)
   - pass iface to plugin
   - prototype in qgis: python console: dir(iface) action
+  - [cookbook](http://docs.qgis.org/testing/en/docs/pyqgis_developer_cookbook/)
 - 11:00 Allow users to try Lutra's tut.
 - 13:00 Extend it to talk to api.
 - 14:00 Open discussions with focus o group questions.
