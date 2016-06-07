@@ -38,6 +38,8 @@ Day 3
   - QMessageBox (overwrite accept)
   - Designer (on_{{ button name }}}_clicked)
   - [inasafe coding conventions](https://github.com/inasafe/inasafe/wiki/Coding-Standards)
-- 10:00 Allow users to try Lutra's tut.
-- 11:00 Extend it to talk to api.
-- 13:00 Open discussions with focus o group questions.
+  - pass iface to plugin
+  - prototype in qgis: python console: dir(iface) action
+- 11:00 Allow users to try Lutra's tut.
+- 13:00 Extend it to talk to api.
+- 14:00 Open discussions with focus o group questions.
