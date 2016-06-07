@@ -34,7 +34,10 @@ Day 3
   - Running the tests.
   - IFace <-> Plugin
   - Plugin interface: InitGui (registers run and other) Unload
-  - PyQT4
+  - PyQT4 [Docs](http://pyqt.sourceforge.net/Docs/PyQt4/classes.html)
+  - QMessageBox (overwrite accept)
+  - Designer (on_{{ button name }}}_clicked)
+  - [inasafe coding conventions](https://github.com/inasafe/inasafe/wiki/Coding-Standards)
 - 10:00 Allow users to try Lutra's tut.
 - 11:00 Extend it to talk to api.
 - 13:00 Open discussions with focus o group questions.
